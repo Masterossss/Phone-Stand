@@ -1,0 +1,17 @@
+**/bin/
+**/obj/
+**/__pycache__/
+*.log
+*.tmp
+*.user
+.env*
+*.pfx
+*.p12
+*.key
+*.exe
+*.dll
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
